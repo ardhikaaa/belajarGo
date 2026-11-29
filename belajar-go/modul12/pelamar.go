@@ -46,7 +46,7 @@ func main() {
 			break
 		}
 		A[n].id = id
-		fmt.Scan(&A[n].name, &A[n].testGrade, &A[n].testDuration,)
+		fmt.Scan(&A[n].name, &A[n].testGrade, &A[n].testDuration)
 		n++
 	}
 
